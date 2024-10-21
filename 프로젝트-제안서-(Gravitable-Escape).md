@@ -141,21 +141,6 @@ Return
 |024 | 운석 조각 모델링 | Blender | L | 1 | 수집품인 운석 조각|
 |025 | 운석 조각 배치 | Unity/Script | L | 2 | 운석 조각을 맵에 배치, 수집하는 script 작성|
 
-</div></b><!--EndFragment-->
-</body>
-</html>
-
-
-</div></b><!--EndFragment-->
-</body>
-</html>
-
-
-
-</div></b><!--EndFragment-->
-</body>
-</html>
-
 ## 3-3. 개발 일정
 스프린트1
 - Map 기본 패턴 디자인
@@ -187,7 +172,6 @@ Return
 - 최종 데모 준비
 - 최종 발표 준비
 - 프로덕트 백로그 기준: 19, 20, 21, 23, 24, 25
-
 
 ## 3-4. 형상 관리 계획
 깃허브를 통해 관리
